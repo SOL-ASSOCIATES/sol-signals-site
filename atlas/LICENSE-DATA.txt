@@ -1,6 +1,6 @@
 Romanian Energy Grid Atlas - data licence notice
 
-Edition: PUBLIC, DEMO edition. Build 0c62598bc614, built 2026-12-27T00:46:15Z.
+Edition: PUBLIC, DEMO edition. Build c821e9747a82, built 2026-12-28T00:46:16Z.
 
 The files in the data folder are derived from the sources below. Each layer keeps the licence of its source. Sol Associates changed the data
 (selection, simplification, rounding and filtering of text fields); the method of each layer is stated in the page.
