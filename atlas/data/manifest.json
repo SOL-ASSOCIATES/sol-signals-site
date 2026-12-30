@@ -1,8 +1,8 @@
 {
  "tier": "PUBLIC",
  "edition": "demo",
- "build_id": "c821e9747a82",
- "built_at": "2026-12-28T00:46:16Z",
+ "build_id": "fbf51158fe44",
+ "built_at": "2026-12-30T17:45:46Z",
  "preview": false,
  "basemap": {
   "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -78,7 +78,7 @@
     "other": 2,
     "unknown": 25
    },
-   "age_days": 4,
+   "age_days": 6,
    "stale": false,
    "categories": [
     "wind",
@@ -157,7 +157,7 @@
     "other": 3,
     "unknown": 54
    },
-   "age_days": 4,
+   "age_days": 6,
    "stale": false,
    "categories": [
     "wind",
@@ -232,7 +232,7 @@
     "other": 161,
     "unknown": 1141
    },
-   "age_days": 4,
+   "age_days": 6,
    "stale": false,
    "categories": [
     "750",
@@ -303,7 +303,7 @@
     "other": 2060,
     "unknown": 2633
    },
-   "age_days": 4,
+   "age_days": 6,
    "stale": false,
    "categories": [
     "750",
@@ -367,7 +367,7 @@
    "counts": {
     "features": 42
    },
-   "age_days": 4,
+   "age_days": 6,
    "stale": false
   },
   {
@@ -422,7 +422,7 @@
    "counts": {
     "features": 1
    },
-   "age_days": 4,
+   "age_days": 6,
    "stale": false
   },
   {
@@ -438,19 +438,19 @@
     "layer_id": "weather_forecast",
     "metric": "100 m wind speed and total cloud cover forecast",
     "unit": "wind100_ms in m/s; cloud_pct in percent",
-    "as_of": "2026-12-27",
-    "retrieved_at": "2026-12-28T00:46:03Z",
-    "built_at": "2026-12-28T00:46:04Z",
+    "as_of": "2026-12-30",
+    "retrieved_at": "2026-12-30T17:45:25Z",
+    "built_at": "2026-12-30T17:45:26Z",
     "time_basis": "forecast_validity",
     "evidence_label": "FORECAST",
     "verification_status": "UNVERIFIED",
-    "source_ref": "https://data.ecmwf.int/forecasts/20261227/18z/ifs/0p25/oper/",
-    "transform_note": "Run 20261227/18z (stream oper, type fc, 0.25 degree). Wind speed = sqrt(100u^2 + 100v^2) rounded to 0.1 m/s; total cloud cover scaled from a fraction to percent, rounded to 1 percent. One 0.25 degree square per grid point whose centre lies inside the Romania outline; values are the GRIB values at their native steps, with no interpolation or smoothing.",
+    "source_ref": "https://data.ecmwf.int/forecasts/20261230/06z/ifs/0p25/oper/",
+    "transform_note": "Run 20261230/06z (stream oper, type fc, 0.25 degree). Wind speed = sqrt(100u^2 + 100v^2) rounded to 0.1 m/s; total cloud cover scaled from a fraction to percent, rounded to 1 percent. One 0.25 degree square per grid point whose centre lies inside the Romania outline; values are the GRIB values at their native steps, with no interpolation or smoothing.",
     "transform_version": "weather-1",
     "model": "ECMWF IFS HRES open data 0.25 deg",
-    "issued_at": "2026-12-27T18:00:00Z",
-    "valid_from": "2026-12-27T18:00:00Z",
-    "valid_to": "2026-12-30T18:00:00Z",
+    "issued_at": "2026-12-30T06:00:00Z",
+    "valid_from": "2026-12-30T06:00:00Z",
+    "valid_to": "2027-01-02T06:00:00Z",
     "licence": {
      "identifier": "CC-BY-4.0",
      "terms_ref": "https://apps.ecmwf.int/datasets/licences/general/",
@@ -485,7 +485,7 @@
    "counts": {
     "cells": 447
    },
-   "age_days": 1,
+   "age_days": 0,
    "stale": false
   },
   {
@@ -542,7 +542,7 @@
    "counts": {
     "image": 1
    },
-   "age_days": 2579,
+   "age_days": 2581,
    "stale": false
   },
   {
@@ -599,7 +599,7 @@
    "counts": {
     "image": 1
    },
-   "age_days": 2579,
+   "age_days": 2581,
    "stale": false
   },
   {
@@ -615,14 +615,14 @@
     "layer_id": "production_national",
     "metric": "Daily electricity production by fuel, Romania (ENTSO-E bidding zone RO)",
     "unit": "MWh per local day (Europe/Bucharest)",
-    "as_of": "2026-12-27",
-    "retrieved_at": "2026-12-28T00:46:14Z",
-    "built_at": "2026-12-28T00:46:15Z",
+    "as_of": "2026-12-29",
+    "retrieved_at": "2026-12-30T17:45:44Z",
+    "built_at": "2026-12-30T17:45:45Z",
     "time_basis": "interval",
     "evidence_label": "DERIVED",
     "verification_status": "UNVERIFIED",
     "source_ref": "https://transparency.entsoe.eu",
-    "transform_note": "Daily totals by fuel from ENTSO-E actual generation per production type (documentType A75, processType A16, domain RO) for the Europe/Bucharest local days 2026-12-21 to 2026-12-27. For each day that has a stored vintage, the energy of a fuel is the sum of mean power times interval length over the intervals that have a value (each fuel keeps its native interval and is never resampled); the totals are computed by Sol Associates and rounded to 0.1 MWh. A day without a stored vintage is empty (null), never zero. Interval series, excluded columns and raw files are not part of this layer.",
+    "transform_note": "Daily totals by fuel from ENTSO-E actual generation per production type (documentType A75, processType A16, domain RO) for the Europe/Bucharest local days 2026-12-23 to 2026-12-29. For each day that has a stored vintage, the energy of a fuel is the sum of mean power times interval length over the intervals that have a value (each fuel keeps its native interval and is never resampled); the totals are computed by Sol Associates and rounded to 0.1 MWh. A day without a stored vintage is empty (null), never zero. Interval series, excluded columns and raw files are not part of this layer.",
     "transform_version": "production-daily-1",
     "licence": {
      "identifier": "ENTSO-E Transparency Platform Terms of Use (29/03/2023): no licence is stated for this data type",
@@ -631,7 +631,7 @@
     },
     "scope": {
      "geography": "Romania, ENTSO-E bidding zone RO (national total)",
-     "coverage": "7 of the last 7 complete local days (2026-12-21 to 2026-12-27, Europe/Bucharest)",
+     "coverage": "7 of the last 7 complete local days (2026-12-23 to 2026-12-29, Europe/Bucharest)",
      "population": "Aggregated actual generation per production type as reported to ENTSO-E; storage charging load is excluded",
      "denominator": "None: absolute MWh per day, no share of a total",
      "spatial_resolution": "National total, no spatial breakdown",
@@ -741,7 +741,7 @@
     "date_conflicted": 0,
     "suppressed": 3
    },
-   "age_days": 247,
+   "age_days": 249,
    "stale": false,
    "date_word": "Published"
   },
@@ -817,7 +817,7 @@
     "date_conflicted": 0,
     "suppressed": 1
    },
-   "age_days": 89,
+   "age_days": 91,
    "stale": false
   },
   {
@@ -890,7 +890,7 @@
     "date_conflicted": 0,
     "suppressed": 0
    },
-   "age_days": 89,
+   "age_days": 91,
    "stale": false,
    "record_word": "contracts"
   }
@@ -1408,8 +1408,8 @@
    "bytes": 44853
   },
   "data/production_national.json": {
-   "sha256": "c63eb22cc813e6e9cce3450d26011e306acbe65942c1f66c4babfaee221300f6",
-   "bytes": 1491
+   "sha256": "1d06f4a7e0c29a5c3a1fbf274951630b5d8a42aa50faf2b51ce1da7a9cfa5c79",
+   "bytes": 1490
   },
   "data/solar_ghi.json": {
    "sha256": "81dea7496b4cce21ec9138783a3322421a072077097b1c19806c8255c0d2a612",
@@ -1428,8 +1428,8 @@
    "bytes": 613546
   },
   "data/weather_forecast.json": {
-   "sha256": "311bcbc632af06330ee73bc1aa35a0e58fa77f3e2bf74ac84c8b60a09a723f3b",
-   "bytes": 202650
+   "sha256": "299261d3d8ccedaefa85c1725f1ad870cedb2bec3b94ffc01c7205a48a656f82",
+   "bytes": 199823
   }
  },
  "decision_ref": "DR-2026-10-17-001"
