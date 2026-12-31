@@ -1,8 +1,8 @@
 {
  "tier": "PUBLIC",
  "edition": "demo",
- "build_id": "fbf51158fe44",
- "built_at": "2026-12-30T17:45:46Z",
+ "build_id": "3de433c3fa67",
+ "built_at": "2026-12-31T13:45:59Z",
  "preview": false,
  "basemap": {
   "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -27,14 +27,14 @@
     "layer_id": "assets_plants",
     "metric": "Power plants as mapped in OpenStreetMap",
     "unit": "MW",
-    "as_of": "2026-12-24",
-    "retrieved_at": "2026-12-24T01:30:39Z",
-    "built_at": "2026-12-24T01:30:42Z",
+    "as_of": "2026-12-31",
+    "retrieved_at": "2026-12-31T01:30:24Z",
+    "built_at": "2026-12-31T01:30:25Z",
     "time_basis": "snapshot",
     "evidence_label": "OBSERVED",
     "verification_status": "UNVERIFIED",
     "source_ref": "https://www.openstreetmap.org",
-    "transform_note": "Tags parsed as mapped (voltage volts to kV, output to MW), polygons reduced to centroids, generators grouped into plants, county looked up from the counties layer; raw vintage 2026-12-24.",
+    "transform_note": "Tags parsed as mapped (voltage volts to kV, output to MW), polygons reduced to centroids, generators grouped into plants, county looked up from the counties layer; raw vintage 2026-12-31.",
     "transform_version": "assets-1",
     "licence": {
      "identifier": "ODbL-1.0",
@@ -51,7 +51,7 @@
      "coordinate_order": "WGS84_lon_lat"
     },
     "quality": {
-     "missing_count": 606,
+     "missing_count": 604,
      "excluded_count": 0,
      "unmatched_count": 2,
      "limitations": [
@@ -67,7 +67,7 @@
    },
    "counts": {
     "wind": 46,
-    "solar": 523,
+    "solar": 525,
     "hydro": 133,
     "gas": 28,
     "coal": 7,
@@ -78,7 +78,7 @@
     "other": 2,
     "unknown": 25
    },
-   "age_days": 6,
+   "age_days": 0,
    "stale": false,
    "categories": [
     "wind",
@@ -107,14 +107,14 @@
     "layer_id": "assets_generators_unassigned",
     "metric": "Generators not assigned to a mapped plant",
     "unit": "MW",
-    "as_of": "2026-12-24",
-    "retrieved_at": "2026-12-24T01:30:39Z",
-    "built_at": "2026-12-24T01:30:42Z",
+    "as_of": "2026-12-31",
+    "retrieved_at": "2026-12-31T01:30:24Z",
+    "built_at": "2026-12-31T01:30:25Z",
     "time_basis": "snapshot",
     "evidence_label": "OBSERVED",
     "verification_status": "UNVERIFIED",
     "source_ref": "https://www.openstreetmap.org",
-    "transform_note": "Tags parsed as mapped (voltage volts to kV, output to MW), polygons reduced to centroids, generators grouped into plants, county looked up from the counties layer; raw vintage 2026-12-24.",
+    "transform_note": "Tags parsed as mapped (voltage volts to kV, output to MW), polygons reduced to centroids, generators grouped into plants, county looked up from the counties layer; raw vintage 2026-12-31.",
     "transform_version": "assets-1",
     "licence": {
      "identifier": "ODbL-1.0",
@@ -131,7 +131,7 @@
      "coordinate_order": "WGS84_lon_lat"
     },
     "quality": {
-     "missing_count": 836,
+     "missing_count": 844,
      "excluded_count": 0,
      "unmatched_count": 0,
      "limitations": [
@@ -146,7 +146,7 @@
    },
    "counts": {
     "wind": 386,
-    "solar": 490,
+    "solar": 498,
     "hydro": 43,
     "gas": 6,
     "coal": 0,
@@ -157,7 +157,7 @@
     "other": 3,
     "unknown": 54
    },
-   "age_days": 6,
+   "age_days": 0,
    "stale": false,
    "categories": [
     "wind",
@@ -186,14 +186,14 @@
     "layer_id": "assets_substations",
     "metric": "Substations as mapped in OpenStreetMap",
     "unit": "kV",
-    "as_of": "2026-12-24",
-    "retrieved_at": "2026-12-24T01:30:39Z",
-    "built_at": "2026-12-24T01:30:42Z",
+    "as_of": "2026-12-31",
+    "retrieved_at": "2026-12-31T01:30:24Z",
+    "built_at": "2026-12-31T01:30:25Z",
     "time_basis": "snapshot",
     "evidence_label": "OBSERVED",
     "verification_status": "UNVERIFIED",
     "source_ref": "https://www.openstreetmap.org",
-    "transform_note": "Tags parsed as mapped (voltage volts to kV, output to MW), polygons reduced to centroids, generators grouped into plants, county looked up from the counties layer; raw vintage 2026-12-24.",
+    "transform_note": "Tags parsed as mapped (voltage volts to kV, output to MW), polygons reduced to centroids, generators grouped into plants, county looked up from the counties layer; raw vintage 2026-12-31.",
     "transform_version": "assets-1",
     "licence": {
      "identifier": "ODbL-1.0",
@@ -210,7 +210,7 @@
      "coordinate_order": "WGS84_lon_lat"
     },
     "quality": {
-     "missing_count": 1141,
+     "missing_count": 1133,
      "excluded_count": 0,
      "unmatched_count": 2,
      "limitations": [
@@ -228,11 +228,11 @@
     "750": 0,
     "400": 40,
     "220": 52,
-    "110": 371,
-    "other": 161,
-    "unknown": 1141
+    "110": 388,
+    "other": 160,
+    "unknown": 1133
    },
-   "age_days": 6,
+   "age_days": 0,
    "stale": false,
    "categories": [
     "750",
@@ -257,14 +257,14 @@
     "layer_id": "assets_lines",
     "metric": "Power lines, minor lines and cables as mapped in OpenStreetMap",
     "unit": "kV",
-    "as_of": "2026-12-24",
-    "retrieved_at": "2026-12-24T01:30:39Z",
-    "built_at": "2026-12-24T01:30:42Z",
+    "as_of": "2026-12-31",
+    "retrieved_at": "2026-12-31T01:30:24Z",
+    "built_at": "2026-12-31T01:30:25Z",
     "time_basis": "snapshot",
     "evidence_label": "OBSERVED",
     "verification_status": "UNVERIFIED",
     "source_ref": "https://www.openstreetmap.org",
-    "transform_note": "Tags parsed as mapped (voltage volts to kV, output to MW), polygons reduced to centroids, generators grouped into plants, county looked up from the counties layer; raw vintage 2026-12-24.",
+    "transform_note": "Tags parsed as mapped (voltage volts to kV, output to MW), polygons reduced to centroids, generators grouped into plants, county looked up from the counties layer; raw vintage 2026-12-31.",
     "transform_version": "assets-1",
     "licence": {
      "identifier": "ODbL-1.0",
@@ -281,7 +281,7 @@
      "coordinate_order": "WGS84_lon_lat"
     },
     "quality": {
-     "missing_count": 2633,
+     "missing_count": 2603,
      "excluded_count": 0,
      "unmatched_count": 9,
      "limitations": [
@@ -299,11 +299,11 @@
     "750": 0,
     "400": 467,
     "220": 202,
-    "110": 2110,
-    "other": 2060,
-    "unknown": 2633
+    "110": 2147,
+    "other": 2388,
+    "unknown": 2603
    },
-   "age_days": 6,
+   "age_days": 0,
    "stale": false,
    "categories": [
     "750",
@@ -327,9 +327,9 @@
     "layer_id": "counties",
     "metric": "County outlines (OSM admin_level=4)",
     "unit": "geometry",
-    "as_of": "2026-12-24",
-    "retrieved_at": "2026-12-24T01:30:42Z",
-    "built_at": "2026-12-24T01:30:42Z",
+    "as_of": "2026-12-31",
+    "retrieved_at": "2026-12-31T01:30:25Z",
+    "built_at": "2026-12-31T01:30:25Z",
     "time_basis": "snapshot",
     "evidence_label": "DERIVED",
     "verification_status": "UNVERIFIED",
@@ -367,7 +367,7 @@
    "counts": {
     "features": 42
    },
-   "age_days": 6,
+   "age_days": 0,
    "stale": false
   },
   {
@@ -383,9 +383,9 @@
     "layer_id": "country",
     "metric": "Romania outline (OSM admin_level=2)",
     "unit": "geometry",
-    "as_of": "2026-12-24",
-    "retrieved_at": "2026-12-24T01:30:42Z",
-    "built_at": "2026-12-24T01:30:42Z",
+    "as_of": "2026-12-31",
+    "retrieved_at": "2026-12-31T01:30:25Z",
+    "built_at": "2026-12-31T01:30:25Z",
     "time_basis": "snapshot",
     "evidence_label": "DERIVED",
     "verification_status": "UNVERIFIED",
@@ -422,7 +422,7 @@
    "counts": {
     "features": 1
    },
-   "age_days": 6,
+   "age_days": 0,
    "stale": false
   },
   {
@@ -438,19 +438,19 @@
     "layer_id": "weather_forecast",
     "metric": "100 m wind speed and total cloud cover forecast",
     "unit": "wind100_ms in m/s; cloud_pct in percent",
-    "as_of": "2026-12-30",
-    "retrieved_at": "2026-12-30T17:45:25Z",
-    "built_at": "2026-12-30T17:45:26Z",
+    "as_of": "2026-12-31",
+    "retrieved_at": "2026-12-31T13:45:35Z",
+    "built_at": "2026-12-31T13:45:36Z",
     "time_basis": "forecast_validity",
     "evidence_label": "FORECAST",
     "verification_status": "UNVERIFIED",
-    "source_ref": "https://data.ecmwf.int/forecasts/20261230/06z/ifs/0p25/oper/",
-    "transform_note": "Run 20261230/06z (stream oper, type fc, 0.25 degree). Wind speed = sqrt(100u^2 + 100v^2) rounded to 0.1 m/s; total cloud cover scaled from a fraction to percent, rounded to 1 percent. One 0.25 degree square per grid point whose centre lies inside the Romania outline; values are the GRIB values at their native steps, with no interpolation or smoothing.",
+    "source_ref": "https://data.ecmwf.int/forecasts/20261231/06z/ifs/0p25/oper/",
+    "transform_note": "Run 20261231/06z (stream oper, type fc, 0.25 degree). Wind speed = sqrt(100u^2 + 100v^2) rounded to 0.1 m/s; total cloud cover scaled from a fraction to percent, rounded to 1 percent. One 0.25 degree square per grid point whose centre lies inside the Romania outline; values are the GRIB values at their native steps, with no interpolation or smoothing.",
     "transform_version": "weather-1",
     "model": "ECMWF IFS HRES open data 0.25 deg",
-    "issued_at": "2026-12-30T06:00:00Z",
-    "valid_from": "2026-12-30T06:00:00Z",
-    "valid_to": "2027-01-02T06:00:00Z",
+    "issued_at": "2026-12-31T06:00:00Z",
+    "valid_from": "2026-12-31T06:00:00Z",
+    "valid_to": "2027-01-03T06:00:00Z",
     "licence": {
      "identifier": "CC-BY-4.0",
      "terms_ref": "https://apps.ecmwf.int/datasets/licences/general/",
@@ -542,7 +542,7 @@
    "counts": {
     "image": 1
    },
-   "age_days": 2581,
+   "age_days": 2582,
    "stale": false
   },
   {
@@ -599,7 +599,7 @@
    "counts": {
     "image": 1
    },
-   "age_days": 2581,
+   "age_days": 2582,
    "stale": false
   },
   {
@@ -615,14 +615,14 @@
     "layer_id": "production_national",
     "metric": "Daily electricity production by fuel, Romania (ENTSO-E bidding zone RO)",
     "unit": "MWh per local day (Europe/Bucharest)",
-    "as_of": "2026-12-29",
-    "retrieved_at": "2026-12-30T17:45:44Z",
-    "built_at": "2026-12-30T17:45:45Z",
+    "as_of": "2026-12-30",
+    "retrieved_at": "2026-12-31T13:45:56Z",
+    "built_at": "2026-12-31T13:45:57Z",
     "time_basis": "interval",
     "evidence_label": "DERIVED",
     "verification_status": "UNVERIFIED",
     "source_ref": "https://transparency.entsoe.eu",
-    "transform_note": "Daily totals by fuel from ENTSO-E actual generation per production type (documentType A75, processType A16, domain RO) for the Europe/Bucharest local days 2026-12-23 to 2026-12-29. For each day that has a stored vintage, the energy of a fuel is the sum of mean power times interval length over the intervals that have a value (each fuel keeps its native interval and is never resampled); the totals are computed by Sol Associates and rounded to 0.1 MWh. A day without a stored vintage is empty (null), never zero. Interval series, excluded columns and raw files are not part of this layer.",
+    "transform_note": "Daily totals by fuel from ENTSO-E actual generation per production type (documentType A75, processType A16, domain RO) for the Europe/Bucharest local days 2026-12-24 to 2026-12-30. For each day that has a stored vintage, the energy of a fuel is the sum of mean power times interval length over the intervals that have a value (each fuel keeps its native interval and is never resampled); the totals are computed by Sol Associates and rounded to 0.1 MWh. A day without a stored vintage is empty (null), never zero. Interval series, excluded columns and raw files are not part of this layer.",
     "transform_version": "production-daily-1",
     "licence": {
      "identifier": "ENTSO-E Transparency Platform Terms of Use (29/03/2023): no licence is stated for this data type",
@@ -631,7 +631,7 @@
     },
     "scope": {
      "geography": "Romania, ENTSO-E bidding zone RO (national total)",
-     "coverage": "7 of the last 7 complete local days (2026-12-23 to 2026-12-29, Europe/Bucharest)",
+     "coverage": "7 of the last 7 complete local days (2026-12-24 to 2026-12-30, Europe/Bucharest)",
      "population": "Aggregated actual generation per production type as reported to ENTSO-E; storage charging load is excluded",
      "denominator": "None: absolute MWh per day, no share of a total",
      "spatial_resolution": "National total, no spatial breakdown",
@@ -682,7 +682,7 @@
     "unit": "MW",
     "as_of": "2026-04-25",
     "retrieved_at": "2026-09-15T16:25:02Z",
-    "built_at": "2026-12-26T06:22:53Z",
+    "built_at": "2026-12-31T04:01:21Z",
     "time_basis": "snapshot",
     "evidence_label": "DERIVED",
     "verification_status": "UNVERIFIED",
@@ -741,7 +741,7 @@
     "date_conflicted": 0,
     "suppressed": 3
    },
-   "age_days": 249,
+   "age_days": 250,
    "stale": false,
    "date_word": "Published"
   },
@@ -760,7 +760,7 @@
     "unit": "MW",
     "as_of": "2026-09-30",
     "retrieved_at": "2026-11-03T22:15:16Z",
-    "built_at": "2026-12-26T06:22:54Z",
+    "built_at": "2026-12-31T04:01:21Z",
     "time_basis": "snapshot",
     "evidence_label": "DERIVED",
     "verification_status": "UNVERIFIED",
@@ -817,7 +817,7 @@
     "date_conflicted": 0,
     "suppressed": 1
    },
-   "age_days": 91,
+   "age_days": 92,
    "stale": false
   },
   {
@@ -835,7 +835,7 @@
     "unit": "MW",
     "as_of": "2026-09-30",
     "retrieved_at": "2026-11-05T00:54:13Z",
-    "built_at": "2026-12-26T06:23:08Z",
+    "built_at": "2026-12-31T04:01:32Z",
     "time_basis": "snapshot",
     "evidence_label": "DERIVED",
     "verification_status": "UNVERIFIED",
@@ -890,7 +890,7 @@
     "date_conflicted": 0,
     "suppressed": 0
    },
-   "age_days": 91,
+   "age_days": 92,
    "stale": false,
    "record_word": "contracts"
   }
@@ -1368,35 +1368,35 @@
  },
  "data_hashes": {
   "data/assets_generators_unassigned.json": {
-   "sha256": "2e8a5418586b69ba9336aad58947152fa43f18351d282b09fa3ce20d8a447f75",
-   "bytes": 214337
+   "sha256": "3f34262acb7ad79147383d9f71ac89b55cb142a78876884ec25dd2fb1091ded3",
+   "bytes": 216044
   },
   "data/assets_lines_high.json": {
-   "sha256": "913c93409731b75195046421c7575ecfb842cc7cb92915bf7beade752d6a1314",
-   "bytes": 2276193
+   "sha256": "ad9f91531dd9d9d78ff155d33050521952bb8ee3251c8f4775efa6dabd679355",
+   "bytes": 2371782
   },
   "data/assets_lines_low.json": {
-   "sha256": "34f3a21b375c73898f26bfc9619950a3af7d11d9425f2ff5556b3978e8c486d4",
-   "bytes": 934015
+   "sha256": "6e87146263a4a6af3272fcdcb100baae7429e721822a141f59bb0f5ddfc5aae4",
+   "bytes": 925637
   },
   "data/assets_plants.json": {
-   "sha256": "f1267aa7affa9da7d7b2dd1322a097dabce338ba0069ba7c5efa38bd7468db74",
-   "bytes": 196664
+   "sha256": "124ce8c5fa04f69d563f09d221f2f64192efa889bf04f06b3a1eaf3e87a8cd76",
+   "bytes": 197179
   },
   "data/assets_substations.json": {
-   "sha256": "86558cb6940b6ddd9fdb53e48a000368572e986bf8f934ff2cd39dcb47dd38e3",
-   "bytes": 422115
+   "sha256": "1643eb5bc13fb93584bbe88a149e7669dee5deb8acc0ab513d1ebd00acfa1710",
+   "bytes": 423949
   },
   "data/atr_govro_2026_04_25.json": {
-   "sha256": "f45b04fc6315ab2a99eafc194acb3ab2e51e558b94ad8f38c9a957aa8e42130a",
+   "sha256": "7359c1ac238cc8c4fb613a9391302ec2b1300654f2c301ae6993372f492a2584",
    "bytes": 14223
   },
   "data/atr_tel_2026_09_30.json": {
-   "sha256": "c5d51036f819f8bf66e8466c4010705c48d70f264f41b42c763a627d1ef8c379",
+   "sha256": "aa649e8dcad01bb69685e7925d7009ed71d7242f95c0cdcd600fc73006383cd5",
    "bytes": 13882
   },
   "data/atr_telcr_2026_09_30.json": {
-   "sha256": "0eeeda0b055cb84c66c81cf2e6aa37ebe197233cb20a9b08f013f20d9040f939",
+   "sha256": "e8fb4471258b06559228132a55aa6b59c0be44f3faa26f8f3a504a9bcd30d188",
    "bytes": 11891
   },
   "data/counties.json": {
@@ -1408,8 +1408,8 @@
    "bytes": 44853
   },
   "data/production_national.json": {
-   "sha256": "1d06f4a7e0c29a5c3a1fbf274951630b5d8a42aa50faf2b51ce1da7a9cfa5c79",
-   "bytes": 1490
+   "sha256": "923dc1f251ea002809f01032e401c6f4a120b0a06acd803e2595d64b2e039f8b",
+   "bytes": 1491
   },
   "data/solar_ghi.json": {
    "sha256": "81dea7496b4cce21ec9138783a3322421a072077097b1c19806c8255c0d2a612",
@@ -1428,8 +1428,8 @@
    "bytes": 613546
   },
   "data/weather_forecast.json": {
-   "sha256": "299261d3d8ccedaefa85c1725f1ad870cedb2bec3b94ffc01c7205a48a656f82",
-   "bytes": 199823
+   "sha256": "0fe389f1dcdf66418daa2ef15dffaea41dae6006e84b1097b8bab2a1f07332f2",
+   "bytes": 200634
   }
  },
  "decision_ref": "DR-2026-10-17-001"
